@@ -1,0 +1,3 @@
+/Users/aqidatulizzah/OpenGL_main/build/CMakeFiles/app.dir
+/Users/aqidatulizzah/OpenGL_main/build/CMakeFiles/edit_cache.dir
+/Users/aqidatulizzah/OpenGL_main/build/CMakeFiles/rebuild_cache.dir
